@@ -28,6 +28,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0088-merge-sorted-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harshhh1706/DSAPractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshhh1706/DSAPractice/tree/master/0240-search-a-2d-matrix-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
@@ -35,6 +36,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Harshhh1706/DSAPractice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshhh1706/DSAPractice/tree/master/0242-valid-anagram) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
@@ -59,6 +61,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshhh1706/DSAPractice/tree/master/0240-search-a-2d-matrix-ii) |
 ## String
 |  |
@@ -73,6 +76,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshhh1706/DSAPractice/tree/master/0242-valid-anagram) |
 ## Two Pointers
@@ -87,4 +91,12 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harshhh1706/DSAPractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
