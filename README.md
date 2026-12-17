@@ -31,6 +31,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshhh1706/DSAPractice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -58,6 +59,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshhh1706/DSAPractice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -83,10 +85,12 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0088-merge-sorted-array) |
+| [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0136-single-number) |
+| [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -99,4 +103,12 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
