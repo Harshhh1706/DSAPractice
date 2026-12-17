@@ -24,6 +24,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Harshhh1706/DSAPractice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Harshhh1706/DSAPractice/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harshhh1706/DSAPractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -63,6 +64,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Harshhh1706/DSAPractice/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshhh1706/DSAPractice/tree/master/0240-search-a-2d-matrix-ii) |
 ## String
@@ -94,6 +96,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Harshhh1706/DSAPractice/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harshhh1706/DSAPractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Counting
 |  |
