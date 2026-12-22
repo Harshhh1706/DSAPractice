@@ -34,6 +34,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshhh1706/DSAPractice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
+| [1470-shuffle-the-array](https://github.com/Harshhh1706/DSAPractice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Harshhh1706/DSAPractice/tree/master/1929-concatenation-of-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
