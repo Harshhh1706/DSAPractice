@@ -36,6 +36,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/Harshhh1706/DSAPractice/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harshhh1706/DSAPractice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/Harshhh1706/DSAPractice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Harshhh1706/DSAPractice/tree/master/1929-concatenation-of-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
@@ -47,6 +48,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshhh1706/DSAPractice/tree/master/0242-valid-anagram) |
 | [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harshhh1706/DSAPractice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
 |  |
@@ -94,6 +96,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshhh1706/DSAPractice/tree/master/0242-valid-anagram) |
 | [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harshhh1706/DSAPractice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -145,4 +148,8 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0509-fibonacci-number) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harshhh1706/DSAPractice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
