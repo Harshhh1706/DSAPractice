@@ -35,6 +35,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshhh1706/DSAPractice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/Harshhh1706/DSAPractice/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/Harshhh1706/DSAPractice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Harshhh1706/DSAPractice/tree/master/1929-concatenation-of-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
@@ -45,6 +46,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshhh1706/DSAPractice/tree/master/0242-valid-anagram) |
+| [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
 |  |
@@ -91,6 +93,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshhh1706/DSAPractice/tree/master/0242-valid-anagram) |
+| [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
 ## Two Pointers
 |  |
 | ------- |
@@ -103,6 +106,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | ------- |
 | [0136-single-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
+| [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
 ## Dynamic Programming
 |  |
 | ------- |
