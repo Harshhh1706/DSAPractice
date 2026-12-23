@@ -34,6 +34,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshhh1706/DSAPractice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Harshhh1706/DSAPractice/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harshhh1706/DSAPractice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -47,6 +48,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshhh1706/DSAPractice/tree/master/0242-valid-anagram) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harshhh1706/DSAPractice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
