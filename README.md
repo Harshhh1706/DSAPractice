@@ -77,6 +77,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Harshhh1706/DSAPractice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/Harshhh1706/DSAPractice/tree/master/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/Harshhh1706/DSAPractice/tree/master/0344-reverse-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -95,6 +96,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0075-sort-colors](https://github.com/Harshhh1706/DSAPractice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0088-merge-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
+| [0344-reverse-string](https://github.com/Harshhh1706/DSAPractice/tree/master/0344-reverse-string) |
 ## Bit Manipulation
 |  |
 | ------- |
