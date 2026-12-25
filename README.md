@@ -157,5 +157,6 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Database
 |  |
 | ------- |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/Harshhh1706/DSAPractice/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Harshhh1706/DSAPractice/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
