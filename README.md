@@ -24,6 +24,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Harshhh1706/DSAPractice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Harshhh1706/DSAPractice/tree/master/0015-3sum) |
 | [0053-maximum-subarray](https://github.com/Harshhh1706/DSAPractice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Harshhh1706/DSAPractice/tree/master/0054-spiral-matrix) |
@@ -104,6 +105,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Harshhh1706/DSAPractice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Harshhh1706/DSAPractice/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Harshhh1706/DSAPractice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0088-merge-sorted-array) |
@@ -162,4 +164,8 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | ------- |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Harshhh1706/DSAPractice/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Harshhh1706/DSAPractice/tree/master/1757-recyclable-and-low-fat-products) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Harshhh1706/DSAPractice/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
