@@ -24,6 +24,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Harshhh1706/DSAPractice/tree/master/0015-3sum) |
 | [0053-maximum-subarray](https://github.com/Harshhh1706/DSAPractice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Harshhh1706/DSAPractice/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Harshhh1706/DSAPractice/tree/master/0075-sort-colors) |
@@ -92,6 +93,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Harshhh1706/DSAPractice/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Harshhh1706/DSAPractice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
@@ -102,6 +104,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Harshhh1706/DSAPractice/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Harshhh1706/DSAPractice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0088-merge-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
