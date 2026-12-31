@@ -29,6 +29,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0053-maximum-subarray](https://github.com/Harshhh1706/DSAPractice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Harshhh1706/DSAPractice/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Harshhh1706/DSAPractice/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Harshhh1706/DSAPractice/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harshhh1706/DSAPractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0136-single-number) |
@@ -114,6 +115,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Harshhh1706/DSAPractice/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
@@ -168,4 +170,8 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Harshhh1706/DSAPractice/tree/master/0011-container-with-most-water) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Harshhh1706/DSAPractice/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
