@@ -26,6 +26,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | ------- |
 | [0011-container-with-most-water](https://github.com/Harshhh1706/DSAPractice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Harshhh1706/DSAPractice/tree/master/0015-3sum) |
+| [0046-permutations](https://github.com/Harshhh1706/DSAPractice/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Harshhh1706/DSAPractice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Harshhh1706/DSAPractice/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Harshhh1706/DSAPractice/tree/master/0075-sort-colors) |
@@ -173,5 +174,6 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/Harshhh1706/DSAPractice/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Harshhh1706/DSAPractice/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
