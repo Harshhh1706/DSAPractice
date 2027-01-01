@@ -59,6 +59,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Harshhh1706/DSAPractice/tree/master/0062-unique-paths) |
 | [0509-fibonacci-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0509-fibonacci-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
@@ -124,6 +125,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Harshhh1706/DSAPractice/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Harshhh1706/DSAPractice/tree/master/0062-unique-paths) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harshhh1706/DSAPractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0509-fibonacci-number) |
 ## Counting
@@ -176,4 +178,8 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | ------- |
 | [0046-permutations](https://github.com/Harshhh1706/DSAPractice/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Harshhh1706/DSAPractice/tree/master/0078-subsets) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Harshhh1706/DSAPractice/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
