@@ -26,6 +26,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | ------- |
 | [0011-container-with-most-water](https://github.com/Harshhh1706/DSAPractice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Harshhh1706/DSAPractice/tree/master/0015-3sum) |
+| [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/Harshhh1706/DSAPractice/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Harshhh1706/DSAPractice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Harshhh1706/DSAPractice/tree/master/0054-spiral-matrix) |
@@ -49,6 +50,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Harshhh1706/DSAPractice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
 | [0169-majority-element](https://github.com/Harshhh1706/DSAPractice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Harshhh1706/DSAPractice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshhh1706/DSAPractice/tree/master/0242-valid-anagram) |
@@ -65,6 +67,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/Harshhh1706/DSAPractice/tree/master/0054-spiral-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshhh1706/DSAPractice/tree/master/0240-search-a-2d-matrix-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
@@ -176,10 +179,19 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/Harshhh1706/DSAPractice/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Harshhh1706/DSAPractice/tree/master/0078-subsets) |
 ## Combinatorics
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Harshhh1706/DSAPractice/tree/master/0062-unique-paths) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
