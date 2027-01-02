@@ -43,6 +43,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Harshhh1706/DSAPractice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Harshhh1706/DSAPractice/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
+| [0980-unique-paths-iii](https://github.com/Harshhh1706/DSAPractice/tree/master/0980-unique-paths-iii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harshhh1706/DSAPractice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/Harshhh1706/DSAPractice/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Harshhh1706/DSAPractice/tree/master/1929-concatenation-of-array) |
@@ -71,6 +72,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/Harshhh1706/DSAPractice/tree/master/0054-spiral-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshhh1706/DSAPractice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0980-unique-paths-iii](https://github.com/Harshhh1706/DSAPractice/tree/master/0980-unique-paths-iii) |
 | [2965-find-missing-and-repeated-values](https://github.com/Harshhh1706/DSAPractice/tree/master/2965-find-missing-and-repeated-values) |
 ## Simulation
 |  |
@@ -125,6 +127,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0136-single-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/Harshhh1706/DSAPractice/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/Harshhh1706/DSAPractice/tree/master/0645-set-mismatch) |
+| [0980-unique-paths-iii](https://github.com/Harshhh1706/DSAPractice/tree/master/0980-unique-paths-iii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -184,6 +187,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0046-permutations](https://github.com/Harshhh1706/DSAPractice/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Harshhh1706/DSAPractice/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Harshhh1706/DSAPractice/tree/master/0078-subsets) |
+| [0980-unique-paths-iii](https://github.com/Harshhh1706/DSAPractice/tree/master/0980-unique-paths-iii) |
 ## Combinatorics
 |  |
 | ------- |
@@ -197,4 +201,8 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/Harshhh1706/DSAPractice/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
