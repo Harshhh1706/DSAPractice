@@ -28,6 +28,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | [0015-3sum](https://github.com/Harshhh1706/DSAPractice/tree/master/0015-3sum) |
 | [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/Harshhh1706/DSAPractice/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Harshhh1706/DSAPractice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Harshhh1706/DSAPractice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Harshhh1706/DSAPractice/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Harshhh1706/DSAPractice/tree/master/0075-sort-colors) |
@@ -181,6 +182,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 | ------- |
 | [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/Harshhh1706/DSAPractice/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Harshhh1706/DSAPractice/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Harshhh1706/DSAPractice/tree/master/0078-subsets) |
 ## Combinatorics
 |  |
@@ -190,6 +192,7 @@ My Data Structures & Algorithms practice and LeetCode solutions.
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Harshhh1706/DSAPractice/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/Harshhh1706/DSAPractice/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
